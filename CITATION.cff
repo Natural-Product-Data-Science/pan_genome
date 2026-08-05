@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: panlm
+message: >-
+  If you found panlm useful, please cite it
+  as specified below.
+type: software
+authors:
+  - family-names: Blin
+    given-names: Kai
+    orcid: 'https://orcid.org/0000-0003-3764-6051'
+  - family-names: Larsen
+    given-names: Niels Jakob
+	orcid: 'https://orcid.org/0009-0003-3144-8609'
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21808365
+    description: Zenodo Archive
+repository-code: 'https://github.com/Natural-Product-Data-Science/panlm'
+url: 'https://github.com/Natural-Product-Data-Science/panlm'
+abstract: >
+	Current pangenome construction methods rely on nucleotide or protein
+	sequence alignment, limiting detection of remote orthologs and functional
+	relationships. We introduce a method using protein language model
+	embeddings to capture relationships beyond sequence similarity. It combines
+	approximate nearest-neighbor search with HDBSCAN, DBSCAN, or weighted
+	single-linkage clustering at multiple similarity thresholds. GPU
+	acceleration, dynamic batching, and ONNX optimization enable approximately
+	linear scaling to millions of proteins. We evaluated the method on subsets
+	of OrthoDB and CAFA5 against SCARAP, a representative
+	pangenome-construction tool. Our method produced more specific clusters
+	than SCARAP across both datasets. SCARAP showed greater within-cluster term
+	consistency on OrthoDB, whose labels are inferred using sequence alignment,
+	whereas both methods showed lower and similar term consistency on
+	experimentally validated CAFA5 data. Nevertheless, our method yielded
+	superior cluster quality on both datasets and outperformed SCARAP across
+	all measures of functional consistency and coherence on CAFA5. We further
+	demonstrate its scalability and utility by characterizing the pangenome of
+	1,034 Streptomyces genomes. The pipeline is available at
+	https://github.com/Natural-Product-Data-Science/panlm
+license: GPL-3.0-or-later
+version: '0.1.0'
+date-released: '2026-06-06'

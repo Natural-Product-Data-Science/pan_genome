@@ -80,3 +80,11 @@ panlm --input_dir <path to folder with genomes in it>
 ## example run
 panlm --input_dir "example_files/*.gbk" --output_dir /example_files/test
 ```
+
+
+## Citing
+If you use `panlm`, please cite both our preprint https://doi.org/10.64898/2026.06.04.730042 and the software repository https://doi.org/10.5281/zenodo.21808365
+
+## License
+`panlm` is available under the GNU General Public License version 3 (or later), see [`LICENSE`](LICENSE) for details.
+`src/panlm/DBSampler.py` is adapted from https://github.com/Raibows/DynamicBatchSampler also licensed under GPLv3
